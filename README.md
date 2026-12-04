@@ -50,7 +50,7 @@ Stone-Paper-Scissors/
 
 ## 🌐 Live Demo
 
-:DemoLink__https://subhojittt-py.github.io/stonepaperscissor/
+https://subhojittt-py.github.io/stonepaperscissor/
 
 ## 👨‍💻 Author
 
